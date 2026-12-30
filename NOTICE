@@ -1,0 +1,36 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PRIVATE-CORE PROVENANCE SEAL
+Public Showcase : https://github.com/skmainuddin745-spec/Passbound-Sky
+Private Core    : Passbound-Sky-Private (restricted access)
+Author          : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright       : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC      : 2026-12-30T14:43:34Z
+Private Commit  : 1fb5c36d919dd0d90cb2dce811acea9c120b237a
+Core Snapshot   : 343 tracked files | 114,134,482 bytes
+Root SHA-256    : 5cd2b6005becefb96e0bef849245e6ec05fd4ebad316625252184fdffe6bf313
+
+================================================================================
+SUBSYSTEM CATEGORY DIGESTS (SHA-256 — ZERO SOURCE EXPOSURE)
+================================================================================
+.glb         |    84 files | 4e9f01d9f600f62d48a2ca19a0537a668de21f32787a7369f4a321da4712fdc4
+.js          |    68 files | 7b621d6feb453e4065cf29edeb5276c5628f053a938fbedd6e70b534afda4101
+.png         |    49 files | 2790317b2cbe99c9f25b2daf7ee965bfdc10f30e8db4fe86d44fc605db3aee32
+.jpg         |    46 files | cdfbaebfb639963c7e634c2c98787da7de9d19880dcaf3b1d6417d2f02adf9aa
+.json        |    24 files | 5b0f42d73a3429a9df9f4e5dded2215d097545f82ecd90f913e873ca38e17238
+.webp        |    18 files | 8a8af9591b8b0611be4e727b2c2cac485fc64a94f0f87971a697db05e7246928
+.wav         |    17 files | 308cc11d991e4ae87c1e46fc3b9cda367d41a8fa5cada4dddfbf01dd8c83549e
+.xml         |     8 files | 66309b2d0807953a88373d8e9aeaf61d2d051bd08e28661957ed89aadf10c137
+.java        |     8 files | f0d126e7463c45df788ae0894cd3b5bc0a3eaac01032524cb723c27c0ef543f1
+.txt         |     6 files | addfa7826306eeefcc9a113a4def94e60508bf2484e75f1d1b6f6cb347402b69
+(no-ext)     |     3 files | b7743d28941d2efd8d29292b780604d2043954c33057056285e944bbb6352326
+.md          |     3 files | a61118017b3ad7bf9e2ffb3ff63d9f26b2e9798efaa2e865a8916aaafd9a321b
+.woff2       |     2 files | 71e9371210b726f4a907b898808bd93908c2145b2a5b96c4fe7602317a74065a
+.bat         |     1 files | a4ce89aa42d258e894ee1c9555e34c19d8babf4f844b32786e94851d7d1d4504
+.css         |     1 files | 5a82b6cb2acb4e94c50b59c060e5e3363d20487cd352e4fc1ac1c1ee68c8298e
+.html        |     1 files | 1b2db919b1a927b872f10bc23e2a36b2942050fa0637615f27b92c9b9e1e2ef2
+.ps1         |     1 files | b2d48a2e411c26879cda5442d565844a12f80c4af0b63fe5a1eb65a09c27629d
+.sh          |     1 files | 9dfb8cb611097e424d2652a5713e214303425c194f9f25f43da0e7507a619153
+.py          |     1 files | a0b36c59e0a621a5393732110f1f5a10da6e3578e9ee2e703b5c421b6fcd506e
+.mjs         |     1 files | aabd463e271ea462bb8ff37c1091440b44a367e7836afa5b52985147b60ebbb7
+
+Verification: SK Mainuddin retains the matching private repository snapshot and can
+cryptographically prove authorship and prior-art timestamp against the Root SHA-256 above.
