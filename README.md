@@ -4,7 +4,7 @@
 
 ### *Ride 13 of Earth's Most Iconic Mountain Passes & Wild Corridors — Then Park Anywhere and Explore the World on Foot, in Water, on Snow, and in the Sky.*
 
-[![Play Live Web Version](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Play%20Live%20Web%20Version-Launch%20in%20Browser-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://skmainuddin745-spec.github.io/Passbound-Sky/)
+[![Play Restricted Web Preview](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Play%20Restricted%20Preview-2%2F13%20Roads%20%C2%B7%203%2F25%20Bikes-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://skmainuddin745-spec.github.io/Passbound-Sky/)
 [![Engine](https://img.shields.io/badge/Engine-Three.js%20r180%20%7C%20WebGL2-049EF4?style=for-the-badge&logo=threedotjs&logoColor=white)](#architecture--subsystems)
 [![Roads](https://img.shields.io/badge/Real%20Mapped%20Roads-13%20Routes%20(378.1%20km)-2E7D32?style=for-the-badge)](#13-real-world-mapped-roads-3781-km-total)
 [![Bikes](https://img.shields.io/badge/Motorcycles-25%20Across%205%20Classes-D84315?style=for-the-badge)](#why-youll-want-to-ride)
@@ -71,12 +71,12 @@
 
 ---
 
-## ▶️ Play Live Web Version (Restricted Hosted Edition)
+## ▶️ Play Restricted Web Preview Edition (2/13 Roads · 3/25 Bikes)
 
-**[🚀 Launch Passbound Sky in Your Browser →](https://skmainuddin745-spec.github.io/Passbound-Sky/)**
+**[🚀 Launch Passbound Sky Restricted Preview in Your Browser →](https://skmainuddin745-spec.github.io/Passbound-Sky/)**
 
-- **Zero installation required** — runs the full WebGL2 engine directly in Chrome, Edge, or mobile browsers (same web runtime as the Android edition; best over Wi-Fi for first load, hold phone landscape for touch controls).
-- **Restricted Distribution:** Served as a minified, comment-stripped, **domain-locked** production bundle (`skmainuddin745-spec.github.io` only, anti-iframe & AI/TDM opt-out enforced). Complete readable source code, 3D model build pipelines, and Android APK host code remain safeguarded in `Passbound-Sky-Private`.
+- **Curated Preview Scope:** Enables **2 real-world mapped roads** (*Rohtang Pass* & *Amazon: Manu Road*) and **3 motorcycles** (*Kestrel Traverse*, *Bram Scrambler*, *Vektor R4*) directly in Chrome, Edge, or mobile browsers (zero installation required; hold phone landscape for touch controls).
+- **Physically Stripped & Domain-Locked:** The remaining **11 mountain/wilderness corridors**, **22 motorcycles**, 12 drivetrain sound banks, 51 non-preview 3D models, complete source modules, build pipelines, and Android APK host code are **physically removed** from the public web build and safeguarded exclusively in `Passbound-Sky-Private`. Served as a minified, **domain-locked** bundle (`skmainuddin745-spec.github.io` only, anti-iframe & AI/TDM opt-out enforced).
 
 ---
 
