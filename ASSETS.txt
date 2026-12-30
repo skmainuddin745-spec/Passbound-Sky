@@ -1,0 +1,436 @@
+PASSBOUND SKY — Third-Party Assets, Geospatial Datasets, and Licences
+Author: SK Mainuddin (https://github.com/skmainuddin745-spec)
+(c) 2026 SK Mainuddin. All rights reserved.
+
+All of it may be used in a commercial game. The credits in the game (Settings, General, Credits and data sources)
+must stay, because most of these licences ask for them.
+
+3D MODELS
+
+data/models/c32f7b.glb
+    Kestrel Traverse: "Akt Tt Ds 200 repainted" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/c32f7b87090d4ce4b10c76e844dc86cd
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/290e77.glb
+    Bram Scrambler: "Motorcycle Bonda" by TraianDumbrava, CC BY 4.0
+    https://sketchfab.com/3d-models/290e77e5a7f44a47aa76910e59dfc806
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/70cecf.glb
+    Vektor R4: "Z1000 2014" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/70cecfa5568347428c5ad72e9a156be9
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/c02dec.glb
+    Ochre Brat: "Cafe Racer" by milinam2002, CC BY 4.0
+    https://sketchfab.com/3d-models/c02dec85ac0541b8ab6dd56098706b50
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/4b76c9.glb
+    Marlowe 750: "Classic Motorcycle" by MoraAzul, CC BY 4.0
+    https://sketchfab.com/3d-models/4b76c94d593b4dc297d91c5c545193da
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/a38557.glb
+    Big Basin: "1990 Fatboy inspired Cruiser Motorcycle" by alpha_0816, CC BY 4.0
+    https://sketchfab.com/3d-models/a38557914e324e418a407071eaedf6ec
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/b0d453.glb
+    Dubrova 350: "Old motorcycle" by Silversem, CC BY 4.0
+    https://sketchfab.com/3d-models/b0d453e026b24d8496b14a2fa046f457
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/158b48.glb
+    Ampere H1: "SPY-HYPERSPORT" by Amvall.Vall, CC BY 4.0
+    https://sketchfab.com/3d-models/158b48d550144451a59731720f63650a
+    Changes: simplified, joined, rescaled, repainted, lettering and number plates painted out, textures merged
+data/models/ee6440.glb
+    Vektor RR: "Motorcycle [Ducati Super Sports]" by Noaah, CC BY 4.0
+    https://sketchfab.com/3d-models/ee644039cc634ae88be57e68a83c4aeb
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/5cbc44.glb
+    Goral 300: "Kx300" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/5cbc44ac658b4828b663f97c0d23df79
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/5cbc44.glb
+    Goral 300: "Honda XR 125" by stevelamuerte, CC BY 4.0
+    https://sketchfab.com/3d-models/952d69c41f4f4c01aee134766b12d4bd
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/432dbc.glb
+    Tarantella 750: "imola 750 for download" by anohito, CC BY 4.0
+    https://sketchfab.com/3d-models/432dbc519e0e4a5db5100fe71664ceaa
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/accbf2.glb
+    Shikra 160: "Pulsar 135 Ls 2" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/accbf2048c9344718791588b70d2ebf8
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/fd6a52.glb
+    Nightjar 1800: "Motorcycle" by HugoVilladiego, CC BY 4.0
+    https://sketchfab.com/3d-models/fd6a52db9c4348c3a6565811a58c23cf
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering and number plates painted out
+data/models/rider.glb
+    Rider's helmet: "Racer Girl" by better_peter, CC BY 4.0
+    https://sketchfab.com/3d-models/c64ba6f76a804c7f99563bfcef225f06
+    Changes: only the helmet is used, repainted; jacket, trousers, boots and gloves were made for this game
+data/models/suv.glb
+    SUV: "Generic SUV - Low poly model" by DanielZhabotinsky, CC BY 4.0
+    https://sketchfab.com/3d-models/2866efdfa943484391ef8313768e074d
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/van.glb
+    Van: "Old Chevy van - Low poly model" by DanielZhabotinsky, CC BY 4.0
+    https://sketchfab.com/3d-models/09d718c9cf72401b8534d265a06a803f
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/pickup.glb
+    Pickup: "Generic 90s light pickup - Low poly model" by DanielZhabotinsky, CC BY 4.0
+    https://sketchfab.com/3d-models/6c48c94be8974dc7a5932f697c0ba68f
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/coupe.glb
+    Car: "*FREE* Lowpoly Generic SUV" by mk2design, CC BY 4.0
+    https://sketchfab.com/3d-models/edc994ad28ed438cb365c0e0389ac177
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/flatbed.glb
+    Flatbed truck: "Chevrolet Jumbo Truck" by Medhatelo, CC BY 4.0
+    https://sketchfab.com/3d-models/27a0aaa34e7d4ea7877393178d82b01c
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/army.glb
+    Canvas truck: "GAZ-66 Offroad Truck" by grox777, CC BY 4.0
+    https://sketchfab.com/3d-models/1cc3374ed6874124991c8058ec79c3d3
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/bus.glb
+    Bus: "Bus USSR - low" by milionna, CC BY 4.0
+    https://sketchfab.com/3d-models/c7cb694adeea44b2accb97946fb5d5e7
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/chalet.glb
+    Alpine house: "Alpine Chalet" by Gerhald, CC BY 4.0
+    https://sketchfab.com/3d-models/2ac40506a2d74e60be6e9df6657a6367
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/hphouse.glb
+    Himachal house: "Desi House in HP" by topfrank2013, CC BY 4.0
+    https://sketchfab.com/3d-models/74aab9378a684397bbf4e6c2faa3e013
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/stupa.glb
+    Stupa: "Golden Stupa" by Toku, CC BY 4.0
+    https://sketchfab.com/3d-models/8d7862c7592e4b6c9240bbac55cd92c9
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/rocks.glb
+    Rocks (Poly Haven, CC0)
+    Rock Moss Set 01 by Kless Gyzen, polyhaven.com, CC0
+    Changes: simplified, textures made smaller
+data/models/life_goat.glb
+    Goat: "Low-poly Goat" by Zafflex, CC BY 4.0
+    https://sketchfab.com/3d-models/e08bb2e734004870b1ed4c21f111a854
+    Changes: reshaped, new coat, two detail levels
+data/models/life_cow.glb
+    Cow: "Cow" by JosueBoisvert, CC BY 4.0
+    https://sketchfab.com/3d-models/99d333e3b4e4470a8d7d38436489c001
+    Changes: simplified, rescaled, repainted, two detail levels
+data/models/life_sheep.glb
+    Sheep: "Bighorn Sheep" by fromthestone, CC BY 4.0
+    https://sketchfab.com/3d-models/d02aca356cfb4d5b9836b7c4663bd447
+    Changes: reshaped from a bighorn into a sheep, new coat, two detail levels
+data/models/life_dog.glb
+    Dog: "доберман dog" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/2f9986e6ba4345fdabf71ed43c1086dd
+    Changes: simplified, reshaped, new coat, two detail levels
+data/models/life_horse.glb
+    Horse: "лошадь horse" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/6b16309d6dfc4ed1978e1748ebcf4530
+    Changes: reshaped, new coat, two detail levels
+data/models/life_yak.glb
+    Yak: "БИЗОН BISON" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/3c1734c020cc47fa90166a15ce585430
+    Changes: reshaped from a bison into a yak, new coat, two detail levels
+data/models/moto_a.glb
+    Touring riders in traffic: "Akt Tt Ds 200 repainted" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/c32f7b87090d4ce4b10c76e844dc86cd
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/moto_a.glb
+    Touring riders in traffic: "Racer Girl" by better_peter, CC BY 4.0
+    https://sketchfab.com/3d-models/c64ba6f76a804c7f99563bfcef225f06
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/moto_b.glb
+    Roadster riders in traffic: "Classic Motorcycle" by MoraAzul, CC BY 4.0
+    https://sketchfab.com/3d-models/4b76c94d593b4dc297d91c5c545193da
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/moto_b.glb
+    Roadster riders in traffic: "Racer Girl" by better_peter, CC BY 4.0
+    https://sketchfab.com/3d-models/c64ba6f76a804c7f99563bfcef225f06
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/life_stop.glb
+    Riders taking a photo: "Akt Tt Ds 200 repainted" by EmanuelRestrepoVelez, CC BY 4.0
+    https://sketchfab.com/3d-models/c32f7b87090d4ce4b10c76e844dc86cd
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/life_stop.glb
+    Riders taking a photo: "Racer Girl" by better_peter, CC BY 4.0
+    https://sketchfab.com/3d-models/c64ba6f76a804c7f99563bfcef225f06
+    Changes: simplified, rescaled, repainted, lettering painted out, textures made smaller
+data/models/life_people.glb
+    People beside the road: "Male civilian v3" by devdesgames, CC BY 4.0
+    https://sketchfab.com/3d-models/5b0b48b3b2ae40b999d6e46a7364f955
+    Changes: new poses, simplified, smaller pictures joined into one, two detail levels
+data/models/life_people.glb
+    People beside the road: "Male civilian v1" by devdesgames, CC BY 4.0
+    https://sketchfab.com/3d-models/866f91409a67408d848bca50d92f420c
+    Changes: new poses, simplified, smaller pictures joined into one, two detail levels
+data/models/life_people.glb
+    People beside the road: "Female civilian v1" by devdesgames, CC BY 4.0
+    https://sketchfab.com/3d-models/53e877e1b0f0446bbbf82809b185a215
+    Changes: new poses, simplified, smaller pictures joined into one, two detail levels
+data/models/life_people.glb
+    People beside the road: "Male civilian v5" by devdesgames, CC BY 4.0
+    https://sketchfab.com/3d-models/156163af17be49dbbc097bcda66bf9fb
+    Changes: new poses, simplified, smaller pictures joined into one, two detail levels
+data/models/life_people.glb
+    People beside the road: "Male civilian v2" by devdesgames, CC BY 4.0
+    https://sketchfab.com/3d-models/793953c6738e409995dc9d204ab14159
+    Changes: new poses, simplified, smaller pictures joined into one, two detail levels
+data/models/w_tiger.glb
+    Tiger: "Lioness" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/67574bbf86f64b83a16399798ceb3b23
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_leopard.glb
+    Leopard: "Leopard" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/0aa47cb5f29647c3964480ec9216468a
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_snowleopard.glb
+    Snow leopard: "Leopard" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/0aa47cb5f29647c3964480ec9216468a
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_jaguar.glb
+    Jaguar: "Leopard" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/0aa47cb5f29647c3964480ec9216468a
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_lion.glb
+    Lion: "Lion" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/48fc306182ea411a92eb10ceb32a7ca9
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_lioness.glb
+    Lioness: "Lioness" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/67574bbf86f64b83a16399798ceb3b23
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_cheetah.glb
+    Cheetah: "Cheetah" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/b36caff5df6148c191629c02e6fe36eb
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_hyena.glb
+    Hyena: "Hyena" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/f74b47c36a10443388905407958db591
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_buffalo.glb
+    Buffalo: "Buffalo" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/14d376df3070448ba82e423c2392057b
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_gaur.glb
+    Gaur: "Buffalo" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/14d376df3070448ba82e423c2392057b
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_gnu.glb
+    Wildebeest: "Wildebeest" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/f01175538f7b4ffe8e2648d772e94c5c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_gazelle.glb
+    Gazelle: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_zebra.glb
+    Zebra: "Zebra" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/60c2a1b0a3004c979fdb1ed1152ac018
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_giraffe.glb
+    Giraffe: "Giraffe" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/d90db5cff6344a04b45cf95d1f32a8a9
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_warthog.glb
+    Warthog: "Warthog" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/77208f9196744bee8c2326ff3217c55c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_elephant.glb
+    African elephant: "Elephant" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/64bced0aa85b4723bc398ea579b21350
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_asian.glb
+    Asian elephant: "Asian Female Elephant" by VapTor, CC BY 4.0
+    https://sketchfab.com/3d-models/4745c4a7b42c467c91851c17de3c8fbe
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_kiang.glb
+    Tibetan wild ass: "Wild- Ass" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/54b3933b79a84b608c6e498c072061a9
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_reindeer.glb
+    Reindeer: "deer" by konstaintin, CC BY 4.0
+    https://sketchfab.com/3d-models/555cb2de36f54e80a588ddd461dab91b
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_wolf.glb
+    Wolf: "wolf animated" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/79bd16a8c36a45c78ccd13b84b7ca99c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller
+data/models/w_dhole.glb
+    Wild dog: "wolf animated" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/79bd16a8c36a45c78ccd13b84b7ca99c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_fox.glb
+    Fox: "wolf animated" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/79bd16a8c36a45c78ccd13b84b7ca99c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_jackal.glb
+    Jackal: "wolf animated" by victory_mirosya, CC BY 4.0
+    https://sketchfab.com/3d-models/79bd16a8c36a45c78ccd13b84b7ca99c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_brownbear.glb
+    Brown bear: "Polar Bear" by Sengchor, CC BY 4.0
+    https://sketchfab.com/3d-models/e4785419f10045e8805c3cecae763048
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_blackbear.glb
+    Black bear: "Polar Bear" by Sengchor, CC BY 4.0
+    https://sketchfab.com/3d-models/e4785419f10045e8805c3cecae763048
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_slothbear.glb
+    Sloth bear: "Polar Bear" by Sengchor, CC BY 4.0
+    https://sketchfab.com/3d-models/e4785419f10045e8805c3cecae763048
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_specbear.glb
+    Spectacled bear: "Polar Bear" by Sengchor, CC BY 4.0
+    https://sketchfab.com/3d-models/e4785419f10045e8805c3cecae763048
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_capybara.glb
+    Capybara: "Capybara" by artoire, CC BY 4.0
+    https://sketchfab.com/3d-models/56845a31b9ec41f6b4124b9a7ecb64b8
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_marmot.glb
+    Marmot: "Capybara" by artoire, CC BY 4.0
+    https://sketchfab.com/3d-models/56845a31b9ec41f6b4124b9a7ecb64b8
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_boar.glb
+    Wild boar: "Warthog" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/77208f9196744bee8c2326ff3217c55c
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_chital.glb
+    Spotted deer, male: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_chitaldoe.glb
+    Spotted deer, female: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_bharal.glb
+    Blue sheep: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_ibex.glb
+    Ibex: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/w_chamois.glb
+    Chamois: "Gazelle" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/4afbf4bd95764e32b8a29168cb2549da
+    Changes: simplified, reshaped, given new joints and movement, textures made smaller, coat repainted to show another animal
+data/models/a_croc.glb
+    Caiman and crocodile: "Crocodile" by hendrikReyneke, CC BY 4.0
+    https://sketchfab.com/3d-models/fe2cbf8040f74bd98e4beb55f9bec164
+    Changes: simplified, reshaped, given new movement, repainted
+data/models/sc350c.glb
+    Sarus 350: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/sc350r.glb
+    Myna 350: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/tw650r.glb
+    Lodestar 650: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/tw650c.glb
+    Lodestar Clubman: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/tw650b.glb
+    Barasingha 650: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/ad450m.glb
+    Monal 450: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine castings are used, simplified and rescaled; all other parts were made for this game
+data/models/tr900n.glb
+    Tercet 900: "Three Cylinder Naked Street Bike" by jamie3d, CC BY 4.0
+    https://sketchfab.com/3d-models/0897a975845647919728095d117a6255
+    Changes: only the engine, some frame parts or fittings are used, simplified and rescaled; all other parts were made for this game
+data/models/ss600f.glb
+    Vektor 600: "Three Cylinder Naked Street Bike" by jamie3d, CC BY 4.0
+    https://sketchfab.com/3d-models/0897a975845647919728095d117a6255
+    Changes: only the engine, some frame parts or fittings are used, simplified and rescaled; all other parts were made for this game
+data/models/pc160v.glb
+    Gharial 1300: "2016 Ducati XDiavel S" by everhard, CC BY 4.0
+    https://sketchfab.com/3d-models/46978b70448942bcaacfd4dd243ac98d
+    Changes: only the engine, some frame parts or fittings are used, simplified and rescaled; all other parts were made for this game
+data/models/sm690m.glb
+    Takin 690: "Cafe Racer" by kowalski_30, CC BY 4.0
+    https://sketchfab.com/3d-models/0147bd2a14584c519af85f4da4873424
+    Changes: only the engine, some frame parts or fittings are used, simplified and rescaled; all other parts were made for this game
+data/models/sco150.glb
+    Passero 150: "SM Vintage Scooter 01 A" by sanchibbo, CC BY 4.0
+    https://sketchfab.com/3d-models/91b031e0cc1b438b8c94bcb6e87aa381
+    Changes: simplified, rescaled, split into moving parts, new tyres, repainted, lettering painted out
+data/models/bx1250.glb
+    Zanskar 1250
+    Made for this game
+data/models/rider2.glb
+    Rider (face and hair on the free base figure of MakeHuman, makehumancommunity.org, CC0; clothes, skin and hair made for this game)
+    Made for this game
+
+GROUND, ROAD, PLANTS, SKY   Poly Haven, https://polyhaven.com, CC0 (no conditions)
+
+data/tex/t0 to t5.webp (ground)
+    Rock Ground 02 (Rob Tuytel), Leafy Grass (Charlotte Baglioni), Rock Face 03 (Dario Barresi, Rico Cilliers), Dry Ground Rocks (Rob Tuytel), Snow 02 (Rob Tuytel), Forest Ground 04 (Rob Tuytel, Rico Cilliers)
+data/tex/roadA*.webp, roadB*.webp
+    Asphalt 02 (Rob Tuytel), Asphalt 04 (Jenelle van Heerden, Sergej Majboroda)
+data/tex/plants_*.webp (trees, bushes, grass, flowers)
+    Fir Tree 01, Fir Sapling, Pine Sapling Small, Grass Medium 01, Celandine 01, Dandelion 01, Fern 02 (Rob Tuytel, Rico Cilliers);
+    Grass Bermuda 01, Grass Medium 02, Shrub 02, Shrub 04, Dry Branches Medium 01 (Rico Cilliers); Moss 01 (Rob Tuytel);
+    Periwinkle Plant (Amal Kumar); Flower Heliophila (Jenelle van Heerden);
+    Searsia Lucida, Searsia Burchellii, Wild Rooibos Bush (James Ray Cock, Jenelle van Heerden).
+    Redrawn as cut-out pictures. Birch, poplar and willow were made for this game with code.
+data/sky/*
+    Kloofendal 48d Partly Cloudy, Kloppenheim 06, Belfast Sunset, Overcast Soil, Qwantani Moonrise, all "Pure Sky" (Greg Zaal, Jarod Guest, Dimitrios Savva, Sergej Majboroda); made smaller, colours matched
+
+ROADS AND PLACE NAMES
+
+data/routes/*/route.json
+    OpenStreetMap contributors, https://www.openstreetmap.org/copyright, ODbL 1.0
+    Changes: roads selected, joined, smoothed. These files stay under the ODbL: anyone may copy them.
+
+HEIGHTS
+
+data/routes/*/hgt.png, far.png
+    Terrain Tiles (Mapzen, Tilezen), https://registry.opendata.aws/terrain-tiles/
+    Read from the tiles' own source tags: SRTM and GMTED2010 (India), EU-DEM (Alps), Austria DGM (Stelvio far view),
+    Kartverket (Norway); small parts of the Norwegian far view: EU-DEM, GMTED2010, ETOPO1, ArcticDEM
+    Changes: smoothed, reshaped along the road
+
+data/routes/yungas, pastaza (hgt.png), data/routes/*/crest.jpg
+    Copernicus DEM GLO-30, https://dataspace.copernicus.eu
+    Produced using Copernicus WorldDEM-30, (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018,
+    provided under COPERNICUS by the European Union and ESA; all rights reserved. Free use, also for sale, with this notice.
+    Changes: smoothed, reshaped along the road, turned into ridge lines (crest.jpg)
+
+GROUND COLOUR
+
+data/routes/yungas, pastaza, tapajos: sat.jpg, farsat.jpg, mask.png
+    Own cloud-free pictures, contains modified Copernicus Sentinel data 2018-2026 (Sentinel-2), free licence
+data/routes/*/sat.jpg, farsat.jpg, mask.png
+    Sentinel-2 cloudless 2016 (EOxCloudless) by EOX IT Services GmbH, https://cloudless.eox.at, CC BY 4.0
+    Changes: cropped, colours adjusted, cloud over Ladakh repainted; mask.png (snow, grass, forest) is worked out from it
+    Take care: from 2018 on this map is for non-commercial use only. Never swap the year.
+
+LETTERING
+
+fonts/overpass*.woff2
+    Overpass by The Overpass Project Authors, https://github.com/RedHatOfficial/Overpass, SIL Open Font License 1.1
+    Two files with Latin letters, as packed by Fontsource, unchanged.
+    The licence text is in the credits and in fonts/OFL.txt.
+
+SOFTWARE
+
+js/vendor/*
+    three.js r180, https://threejs.org, MIT License. The licence text is in the credits.
+    Changes: one import path in GLTFLoader.js
+
+MADE FOR THIS GAME
+
+All other code, all sounds, the bike names, the game text.
